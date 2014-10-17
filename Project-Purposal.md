@@ -1,4 +1,4 @@
-
+![](http://i188.photobucket.com/albums/z267/cameron0191/KnockLockLogo-1.png)
 ***
 
 The nocLock incorporates all the requirements needed for this project and creates an innovative new approach to security solutions and access control.  Have you ever needed to open a door or lock and found yourself with your hands full? Avoid putting down the groceries with the nocLock by opening the lock with your secret knock. Now imagine having the availability to add this concept to any type of lock -  a car door, a window, a safe, etc. In this project we will create just that; a compact module that can be adapted to be used on many locking application.
