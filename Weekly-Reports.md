@@ -2,7 +2,10 @@
 
 ***
 # October 20th - 26th
-Each of our weekly reports for this week can be found [here](https://github.com/ctribe/ECE411-Project/tree/master/411%20Project/nocLock/Documentaion/WPR). 
+Each of our weekly reports for this week can be found [here](https://github.com/ctribe/ECE411-Project/tree/master/411%20Project/nocLock/Documentaion/WPR/wk1). 
 
 # October 27th - Nov. 3rd
-Each of our weekly reports for this week can be found here.
+Each of our weekly reports for this week can be found [here](https://github.com/ctribe/ECE411-Project/tree/master/411%20Project/nocLock/Documentaion/WPR/wk2).
+
+# Nov. 4th - Nov. 9th
+Each of our weekly reports for this week can be found [here](https://github.com/ctribe/ECE411-Project/tree/master/411%20Project/nocLock/Documentaion/WPR/wk3).
