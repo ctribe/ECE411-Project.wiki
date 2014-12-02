@@ -9,3 +9,12 @@ Each of our weekly reports for this week can be found [here](https://github.com/
 
 # Nov. 4th - Nov. 9th
 Each of our weekly reports for this week can be found [here](https://github.com/ctribe/ECE411-Project/tree/master/411%20Project/nocLock/Documentaion/WPR/wk3).
+
+# Nov. 10th - Nov. 17th
+Each of our weekly reports for this week can be found [here](https://github.com/ctribe/ECE411-Project/tree/master/411%20Project/nocLock/Documentaion/WPR/wk4).
+
+# Nov. 17th - Nov. 23th
+Each of our weekly reports for this week can be found [here](https://github.com/ctribe/ECE411-Project/tree/master/411%20Project/nocLock/Documentaion/WPR/wk5).
+
+# Nov. 24th - Nov. 30th
+Each of our weekly reports for this week can be found [here](https://github.com/ctribe/ECE411-Project/tree/master/411%20Project/nocLock/Documentaion/WPR/wk6).
