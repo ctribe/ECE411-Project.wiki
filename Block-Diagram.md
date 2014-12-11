@@ -1,3 +1,5 @@
-Click Below!
+![](http://i188.photobucket.com/albums/z267/cameron0191/KnockLockLogo-1.png)
 
-[here](https://github.com/ctribe/ECE411-Project/tree/master/411%20Project/nocLock/Documentaion.)
+***
+
+Functions block diagrams and flow charts of the nocLock can be found [here](https://github.com/ctribe/ECE411-Project/tree/master/411%20Project/nocLock/Documentaion/System%20Design).
