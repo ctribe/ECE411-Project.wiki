@@ -2,4 +2,4 @@
 
 ***
 
-Functions block diagrams and flow charts of the nocLock can be found [here](https://github.com/ctribe/ECE411-Project/tree/master/411%20Project/nocLock/Documentaion/System%20Design).
+Functional block diagrams and flow charts of the nocLock can be found [here](https://github.com/ctribe/ECE411-Project/tree/master/411%20Project/nocLock/Documentaion/System%20Design).
